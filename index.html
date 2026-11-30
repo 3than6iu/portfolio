@@ -101,6 +101,7 @@ th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)
 .entry{padding:4px 0 32px;max-width:72ch}
 .entry .head{font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 20px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
 .entry h3{font-size:14px;font-weight:500;margin:22px 0 4px}
+.entry p + p{margin-top:12px}
 .entry p{margin:0;font-family:var(--serif);font-size:18px;line-height:1.55}
 .entry .shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
 .entry .shots img{cursor:zoom-in;border:1px solid var(--line)}
@@ -213,6 +214,36 @@ const SITE = {
   /* GALLERY: newest first. Put files in images/gallery/ */
   gallery: [
     {
+      src: "images/gallery/2026-11-paris-people-hat.jpg",
+      title: "Under the Hat",
+      date: "November 2026 · iGEM, Paris",
+      text: "My friend in a bamboo hat, looking down and smiling at something off to the side. He didn't know I was taking it, and that's why I like it."
+    },
+    {
+      src: "images/gallery/2026-11-paris-people-phone.jpg",
+      title: "Something Funny",
+      date: "November 2026 · iGEM, Paris",
+      text: "One of my teammates laughing at something on his phone between sessions. He wasn't paying any attention to me."
+    },
+    {
+      src: "images/gallery/2026-11-paris-people-hotel.jpg",
+      title: "Mid-Sentence",
+      date: "November 2026 · Paris",
+      text: "My friend in the middle of explaining something back at the hotel. The warm lamp light made this much easier to shoot than the dark exhibition hall."
+    },
+    {
+      src: "images/gallery/2026-11-paris-people-team.jpg",
+      title: "Three of Us",
+      date: "November 2026 · iGEM, Paris",
+      text: "Three of my teammates in the middle of the exhibition hall, with the whole crowd behind them."
+    },
+    {
+      src: "images/gallery/2026-11-paris-people-headbands.jpg",
+      title: "Plush Headbands",
+      date: "November 2026 · iGEM, Paris",
+      text: "Two of my teammates in vegetable plush headbands, pulling faces at the camera. I took about ten of these and they didn't stop posing once."
+    },
+    {
       src: "images/gallery/2026-11-paris-eiffel-street.jpg",
       title: "Between the Buildings",
       date: "November 2026 · Paris",
@@ -291,7 +322,14 @@ const SITE = {
       course: "Street Photography: Foundations & Creative Mindsets (Course 1 of 3, Street Photography Specialization)",
       provider: "Coursera",
       approved: "21 Sep 2026",
-      progress: "Course 1: Modules 1–3 of 6 complete; Module 4 next",
+      progress: "Complete: all 6 modules (finished Nov 2026)",
+      switches: "None"
+    },
+    {
+      course: "Street Photography: Gear, Style & On-the-Street Skills (Course 2 of 3, Street Photography Specialization)",
+      provider: "Coursera",
+      approved: "21 Sep 2026",
+      progress: "In progress: Module 1 of 6, “Mastering Your Gear for the Streets”",
       switches: "None"
     }
   ],
@@ -299,6 +337,26 @@ const SITE = {
   /* JOURNAL: newest first. score = my self-score (100 / 89 / 79 / 69);
      teacher = ManageBac score once posted, null until then.          */
   journal: [
+    {
+      date: "30 Nov 2026",
+      course: "Street Photography: finished Course 1, started Course 2 (Gear, Style & On-the-Street Skills), Module 1",
+      score: 100,
+      teacher: null,
+      images: [
+        { src: "images/gallery/2026-11-paris-ladders.jpg", caption: "Strangers don't pose: the three workers on ladders in Paris never stopped moving, and I couldn't ask for a retake." }
+      ],
+      photos: [
+        { src: "images/gallery/2026-11-paris-people-hat.jpg", caption: "Candid, Nov 2026" },
+        { src: "images/gallery/2026-11-paris-people-phone.jpg", caption: "Candid, Nov 2026" },
+        { src: "images/gallery/2026-11-paris-people-hotel.jpg", caption: "Hotel, Nov 2026" },
+        { src: "images/gallery/2026-11-paris-people-team.jpg", caption: "Posed, Nov 2026" },
+        { src: "images/gallery/2026-11-paris-people-headbands.jpg", caption: "Posed, Nov 2026" }
+      ],
+      worked: "This week I focused on photographing people instead of buildings and objects. I went back through my Paris photos from iGEM, worked on the ones of my friends and teammates, and picked five for the gallery. On Coursera I finished the rest of Course 1: Module 4 on observing and building habits, Module 5 on the technical side, and Module 6 on composition and style. That means Course 1 is done. Then I started Course 2, “Gear, Style & On-the-Street Skills,” with Module 1, “Mastering Your Gear for the Streets.”",
+      hard: "Photographing people was a lot harder than buildings. A building stays where it is and waits for you, and people don't.\n\nThe first problem was that my friends changed as soon as they saw the camera. They'd smile, pose or pull a face, and whatever natural moment was there was gone. I took about ten frames of two of my teammates in their plush headbands and they're basically all the same pose. When I put those next to the one of my friend smiling down under the bamboo hat, or my teammate laughing at his phone, the difference is obvious. The good ones are the ones where they forgot I was there.\n\nStrangers were the opposite. When I shot the three workers on ladders in Paris, they never posed and never stopped moving, and I couldn't ask them to do it again. So friends pose too much and strangers don't pose at all, and either way I have to be ready before the moment happens.\n\nThe light was another problem. The exhibition hall was dark and orange, so faces under hats ended up in shadow and some shots came out blurry, while the hotel room with a warm lamp was much easier.\n\nAnd even with friends, it felt a bit awkward pointing my camera straight at someone's face. The way I dealt with it was to stop waiting for people to be ready and take photos when they weren't expecting it, which is how I got the two candid shots I like most.",
+      ran: "100. Nobody told me to switch from buildings to people. I chose to, because it's the part of street photography I've been avoiding, and I worked on it on my own. I also finished all of Course 1 and started Course 2.",
+      next: "I've said in two entries now that I'd take a close photo of a stranger from the front, and I still haven't done it, so I don't want to keep pushing it back. This week I'll go out and ask at least one stranger if I can take their photo. Module 5 of Course 2 is about approaching strangers, so I'll look at it early instead of waiting until I get there. With friends, I'll keep the camera out the whole time so they get used to it and stop posing, and I'll try to shoot near windows or outside instead of under dark indoor lights."
+    },
     {
       date: "23 Nov 2026",
       course: "Street Photography: Foundations & Creative Mindsets, Module 3 + Photoshop editing",
@@ -455,7 +513,7 @@ $("journalList").innerHTML = SITE.journal.map((e, i) => `
     </summary>
     <div class="entry">
       <p class="head">${esc(e.date)} &middot; Course: ${esc(e.course)}</p>
-      ${Q.map(([k, q]) => `<h3>${q}</h3><p>${esc(e[k])}</p>`).join("")}
+      ${Q.map(([k, q]) => `<h3>${q}</h3>${String(e[k] ?? "").split("\n\n").map(t => `<p>${esc(t)}</p>`).join("")}`).join("")}
       ${e.images && e.images.length ? `<div class="shots">${e.images.map(i => `
         <figure><img src="${esc(i.src)}" alt="${esc(i.caption)}" loading="lazy" data-cap="${esc(i.caption)}">
         <figcaption>${esc(i.caption)}</figcaption></figure>`).join("")}</div>` : ""}
