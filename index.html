@@ -214,6 +214,30 @@ const SITE = {
   /* GALLERY: newest first. Put files in images/gallery/ */
   gallery: [
     {
+      src: "images/gallery/2026-12-tokyo-tower.jpg",
+      title: "Looking Straight Up",
+      date: "Tokyo · edited December 2026",
+      text: "I stood right under Tokyo Tower and pointed the camera straight up. From down there the steel turns into a pattern, and the warm orange at the bottom fades into the cold blue-green at the top."
+    },
+    {
+      src: "images/gallery/2026-12-sensoji-hall.jpg",
+      title: "Under the Eaves",
+      date: "Sensō-ji, Tokyo · edited December 2026",
+      text: "The main hall at Sensō-ji at night. I cropped in on the roof so the lit-up wooden brackets fill the frame, and kept the sky almost black so the red and gold stand out. The small crowd at the bottom shows how big it is."
+    },
+    {
+      src: "images/gallery/2026-12-sensoji-pagoda.jpg",
+      title: "Five Storeys",
+      date: "Sensō-ji, Tokyo · edited December 2026",
+      text: "The five-storey pagoda at Sensō-ji, glowing above a dark crowd. I left the corner of another roof in the frame on the right, so it feels like you're standing inside the temple grounds looking up."
+    },
+    {
+      src: "images/gallery/2026-12-backlit-leaves.jpg",
+      title: "Sun Through the Leaves",
+      date: "Edited December 2026",
+      text: "Red and green leaves with the sun shining through them from behind. The haze in the corner is sunlight hitting my lens, and it makes the photo feel like a hot afternoon."
+    },
+    {
       src: "images/gallery/2026-11-paris-people-phone.jpg",
       title: "Something Funny",
       date: "November 2026 · iGEM, Paris",
@@ -324,8 +348,15 @@ const SITE = {
       course: "Street Photography: Course 2 (Gear, Style & On-the-Street Skills), lessons on editing and style",
       score: 100,
       teacher: null,
-      images: [],
-      photos: [],
+      images: [
+        { src: "images/gallery/2026-12-tokyo-tower.jpg", caption: "Tokyo Tower: orange and teal sit almost opposite on the colour wheel, so they only work together if neither one takes over. My first edit pushed both too far." }
+      ],
+      photos: [
+        { src: "images/gallery/2026-12-tokyo-tower.jpg", caption: "Tokyo Tower" },
+        { src: "images/gallery/2026-12-sensoji-hall.jpg", caption: "Sensō-ji" },
+        { src: "images/gallery/2026-12-sensoji-pagoda.jpg", caption: "Sensō-ji" },
+        { src: "images/gallery/2026-12-backlit-leaves.jpg", caption: "Leaves" }
+      ],
       worked: "This week I went back to four of my photos and edited them properly: Tokyo Tower from right underneath, the main hall and the five-storey pagoda at Sensō-ji at night, and some leaves with the sun coming through them. On Coursera I did the Course 2 lessons on editing and building your own style. Last time I only fixed exposure and straightened buildings. This time I tried colour grading by hand to give the photos a look that's mine. Eventually I want my photos to say something from my own angle, and I think finding a style is where that starts.",
       hard: "My biggest mistake was overdoing the colour grading, and I can point to where it went wrong.\n\nThe first problem was grain. Three of the photos are night shots with an almost black sky. I wanted to see more detail in the dark wood at Sensō-ji, so I pushed up the shadows and exposure on the whole photo. The detail came back, but so did all the noise hiding in the dark parts, and the black sky turned grey and speckled. Then I raised clarity and texture to make the roof look sharper, and that made the grain even rougher. So the grain wasn't only the camera's fault. My own sliders made it worse.\n\nThe second problem was that the colours looked fake. On Tokyo Tower I turned up saturation for the whole picture to make the orange steel stand out. It did stand out, but it went almost neon, and the blue-green top started to look like a cartoon. The two colours were fighting each other. I did the same thing to the leaves, and the reds got so strong they didn't look like real leaves anymore.\n\nTo fix the grain, I looked up how other people deal with noise in night photos. Lightroom has a Denoise button in the Detail panel that uses AI to clean up noise and saves a new copy of the photo. If some grain is still there afterwards, the Luminance slider under manual noise reduction smooths it more, but too much makes everything look like plastic, so you have to check at 100% zoom. The more important thing I learned is that brightening the shadows is what brings the noise out in the first place. It's better to brighten only the parts that are already lit and leave the sky dark.\n\nFor the colours, I read about colour harmony. Orange and teal sit almost opposite each other on the colour wheel, which is why they look good together on Tokyo Tower, but only if neither one takes over. So instead of raising saturation on everything, you can use the HSL panel to change just the orange and the aqua. For the Sensō-ji photos it makes more sense to keep everything in the same family of red, orange and gold, so the colours match instead of competing. I also figured out that after staring at an edit for a long time I can't tell anymore if it looks fake, so I need to keep comparing it with the original.",
       ran: "100. Nobody assigned this. I noticed my edits looked wrong, worked out why, and researched how to fix the grain and the colours on my own instead of just leaving the photos the way they were.",
